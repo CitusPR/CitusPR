@@ -1,74 +1,83 @@
-<img src="assets/tetris_cituspr.svg" width="900" alt="CitusPR Tetris">
+<div align="center">
+  <img src="assets/tetris_cituspr.svg" width="900" alt="CitusPR Tetris">
 
-## About Me
+# CitusPR | Software Development
 
-I am an aspiring Software Developer currently retraining (FIAE) with a strong interest in web and mobile application development. 
-My focus is on building clean, user-friendly interfaces and turning ideas into functional digital products. 
-I enjoy learning new technologies, solving problems, and continuously improving my technical and creative skills through real projects.
+**Web & Mobile · Backend Development · IT Automation**
 
-My main interests include full-stack development, UI/UX design, and application architecture. 
-I value structured thinking, teamwork, and long-term growth in the tech industry.
+[Explore my portfolio](https://cituspr.github.io/Project_Portfolio_Website/) · [Browse my repositories](https://github.com/CitusPR?tab=repositories)
+</div>
 
-For more information visit [my portfolio](https://cituspr.github.io/Project_Portfolio_Website/).
+## About me
 
+I am an aspiring software developer retraining as a Fachinformatiker für Anwendungsentwicklung (FIAE). I build practical applications, explore backend architecture and enjoy creating clear, user-friendly interfaces.
 
+My interests include full-stack development, mobile applications, IT automation and network tooling. I use personal projects to develop my technical skills and turn ideas into working prototypes.
 
+## Selected projects
 
+| Project | Focus | Technologies |
+| --- | --- | --- |
+| [DB Backup Tool](https://github.com/CitusPR/db-backup-tool) | Database backup simulation with CLI and web interface | Python, Flask |
+| [Java Task API](https://github.com/CitusPR/java-task-api) | REST endpoints for task management | Java 17, Spring Boot |
+| [NetSpecter](https://github.com/CitusPR/netspecter) | Local network discovery and scanning | Python |
+| [Terminus](https://github.com/CitusPR/terminus-bot) | WhatsApp appointment automation | Make, Twilio, Google Calendar |
+| [Mesopotamia Airlines](https://github.com/CitusPR/MesopotamiaAirlines) | Travel landing page and booking form | HTML, CSS |
+| [HTML Clock](https://github.com/CitusPR/html-clock) | Browser clock | Web development |
+| [Portfolio](https://cituspr.github.io/Project_Portfolio_Website/) | Personal project showcase | Web development |
 
+## Technologies & tools
 
+**Backend and application development**
 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 
-## Tech Stack
+**Web and mobile**
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+**Development tools**
 
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
-![VS_Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Android_Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
+## Project previews
 
+### DB Backup Tool
+A Python project exploring backup workflows through a CLI and Flask web interface.
 
-## WhatsApp Appointment Bot
+<img src="https://raw.githubusercontent.com/CitusPR/db-backup-tool/main/screenshots/web-ui.png" width="760" alt="DB Backup Tool web interface">
 
-A simple, stable WhatsApp bot for appointment booking for businesses – built with Make.
-
-<img width="866" height="800" alt="image" src="https://github.com/user-attachments/assets/f4ea89b1-ca19-49b3-b83b-785e8c0f990d" />
-<img width="1186" height="686" alt="image" src="https://github.com/user-attachments/assets/f2a27480-9068-45cf-8021-77df938b68af" />
-
-
-
-
-
-
-## HTML Clock
-
-[![HTML Clock](clock.png)](https://cituspr.github.io/html-clock/)
-
-## Java REST API Preview
+<details>
+<summary>Java Task API — interface and architecture</summary>
 
 ![Java REST API Preview](https://raw.githubusercontent.com/CitusPR/java-task-api/main/task.png)
 
-
-## Architecture
 ![Architecture](https://raw.githubusercontent.com/CitusPR/java-task-api/main/Architecture.png)
+</details>
 
+<details>
+<summary>Terminus — WhatsApp appointment automation</summary>
 
-## Featured Project – DB Backup Tool
+<img width="760" alt="Appointment automation workflow" src="https://github.com/user-attachments/assets/f4ea89b1-ca19-49b3-b83b-785e8c0f990d" />
+<img width="760" alt="Appointment bot preview" src="https://github.com/user-attachments/assets/f2a27480-9068-45cf-8021-77df938b68af" />
+</details>
 
-A Python CLI & Flask Web UI tool for database backup simulation.
+<details>
+<summary>HTML Clock — live demo</summary>
 
-<img src="https://raw.githubusercontent.com/CitusPR/db-backup-tool/main/screenshots/web-ui.png" width="900"/>
+[![HTML Clock](clock.png)](https://cituspr.github.io/html-clock/)
+</details>
 
+---
 
-
-
-
-
-
+[Visit my portfolio](https://cituspr.github.io/Project_Portfolio_Website/)
