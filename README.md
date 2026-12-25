@@ -14,7 +14,17 @@ I am an aspiring software developer retraining as a Fachinformatiker für Anwend
 
 My interests include full-stack development, mobile applications, IT automation and network tooling. I use personal projects to develop my technical skills and turn ideas into working prototypes.
 
-## Selected projects
+## Featured projects
+
+<div align="center">
+<a href="https://github.com/CitusPR/db-backup-tool"><img src="assets/showcase-db-backup-tool.svg" width="48%" alt="DB Backup Tool"></a>
+<a href="https://github.com/CitusPR/java-task-api"><img src="assets/showcase-java-task-api.svg" width="48%" alt="Java Task API"></a>
+<a href="https://github.com/CitusPR/netspecter"><img src="assets/showcase-netspecter.svg" width="48%" alt="NetSpecter"></a>
+<a href="https://github.com/CitusPR/terminus-bot"><img src="assets/showcase-terminus-bot.svg" width="48%" alt="Terminus"></a>
+</div>
+
+<details>
+<summary>All selected projects</summary>
 
 | Project | Focus | Technologies |
 | --- | --- | --- |
@@ -25,6 +35,8 @@ My interests include full-stack development, mobile applications, IT automation 
 | [Mesopotamia Airlines](https://github.com/CitusPR/MesopotamiaAirlines) | Travel landing page and booking form | HTML, CSS |
 | [HTML Clock](https://github.com/CitusPR/html-clock) | Browser clock | Web development |
 | [Portfolio](https://cituspr.github.io/Project_Portfolio_Website/) | Personal project showcase | Web development |
+
+</details>
 
 ## Technologies & tools
 
@@ -49,6 +61,19 @@ My interests include full-stack development, mobile applications, IT automation 
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+## GitHub activity
+
+[![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=CitusPR&bg_color=101b2c&color=b9c9d9&line=38bdf8&point=34d399&area=true&hide_border=true)](https://github.com/CitusPR)
+
+<details>
+<summary>GitHub statistics and public repository languages</summary>
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=CitusPR&show_icons=true&theme=github_dark&hide_border=true)
+
+![Public repository languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CitusPR&layout=compact&theme=github_dark&hide_border=true)
+
+</details>
 
 ## Project previews
 
