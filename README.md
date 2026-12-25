@@ -64,16 +64,7 @@ My interests include full-stack development, mobile applications, IT automation 
 
 ## GitHub activity
 
-[![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=CitusPR&bg_color=101b2c&color=b9c9d9&line=38bdf8&point=34d399&area=true&hide_border=true)](https://github.com/CitusPR)
-
-<details>
-<summary>GitHub statistics and public repository languages</summary>
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=CitusPR&show_icons=true&theme=github_dark&hide_border=true)
-
-![Public repository languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CitusPR&layout=compact&theme=github_dark&hide_border=true)
-
-</details>
+[View my contribution calendar and recent activity on GitHub](https://github.com/CitusPR#js-contribution-activity)
 
 ## Project previews
 
